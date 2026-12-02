@@ -1,6 +1,6 @@
 const byId = id => document.getElementById(id);
 const editor = byId("editor"), scenes = byId("scenes"), picker = byId("fact"), status = byId("status");
-let id = crypto.randomUUID(), version = 0, lastSaved = null, dirty = false;
+let id = crypto.randomUUID(), version = 0, lastSaved = null, dirty = false, savedDrafts = [];
 const evidence = new Map();
 
 async function api(path, options) {
@@ -68,6 +68,7 @@ function busy(state) {
   for (const button of byId("saved").querySelectorAll("button")) button.disabled = state;
 }
 function savedList(drafts) {
+  savedDrafts = drafts;
   const list = byId("saved"); list.replaceChildren();
   if (!drafts.length) { const li = document.createElement("li"); li.textContent = "No saved drafts yet."; list.append(li); }
   for (const draft of drafts) {
@@ -97,8 +98,9 @@ editor.onsubmit = async event => {
   busy(true);
   try {
     const story = await api("drafts", {method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(draft)});
-    show(story); status.textContent = "Saved revision " + version + ".";
-    savedList((await api("workspace")).drafts);
+    show(story);
+    savedList([{id: story.id, version: story.version, title: story.film.title}, ...savedDrafts.filter(draft => draft.id !== story.id)]);
+    status.textContent = "Saved revision " + version + ".";
   } catch (error) { status.textContent = error.message; }
   finally { busy(false); }
 };
@@ -108,7 +110,16 @@ byId("export").onclick = () => {
   const link = document.createElement("a"); link.href = object; link.download = "arcs-story-"+id+"-v"+version+".json";
   link.click(); setTimeout(()=>URL.revokeObjectURL(object),1000);
 };
-try {
-  const workspace = await api("workspace");
-  sources(workspace.sources); savedList(workspace.drafts); show(null); busy(false);
-} catch (error) {status.textContent = error.message;}
+async function openWorkspace() {
+  byId("retry").hidden = true;
+  busy(true);
+  try {
+    const workspace = await api("workspace");
+    sources(workspace.sources); savedList(workspace.drafts); show(null); busy(false);
+  } catch (error) {
+    status.textContent = error.message;
+    byId("retry").hidden = false;
+  }
+}
+byId("retry").onclick = openWorkspace;
+await openWorkspace();
