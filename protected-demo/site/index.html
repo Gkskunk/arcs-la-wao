@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow"><title>ARCS LA Story Studio</title>
+  <link rel="stylesheet" href="/studio.css"><script type="module" src="/studio.js"></script>
+</head><body>
+  <header><nav aria-label="Workspace"><a class="brand" href="/">ARCS LA <span>Story Studio</span></a><a href="https://wao-demo.kerr-greg.workers.dev/">WAO directory ↗</a></nav></header>
+  <main>
+    <div class="intro"><div><h1>Story Studio</h1><p>Build a timed script from the Los Angeles chapter’s published evidence.</p></div><a href="#sources">View sources ↓</a></div>
+    <div class="workspace">
+      <section class="editor" aria-labelledby="editor-heading">
+        <div class="section-head"><h2 id="editor-heading">Story draft</h2><span id="runtime" aria-live="polite">0 seconds</span></div>
+        <form id="editor"><fieldset id="fields" disabled>
+          <label for="title">Working title</label><input id="title" required maxlength="160" autocomplete="off">
+          <div id="scenes"></div>
+          <div class="source-picker"><label for="fact">Source for the next scene</label><div class="add"><select id="fact"></select><button id="add" type="button">Add scene</button></div></div>
+          <div class="actions"><button class="primary" type="submit">Save draft</button><button id="export" type="button" disabled>Export saved script</button></div>
+        </fieldset></form>
+        <p id="status" role="status">Opening workspace…</p>
+      </section>
+      <aside><section aria-labelledby="saved-heading"><div class="section-head"><h2 id="saved-heading">Saved drafts</h2><button id="new" type="button" disabled>New draft</button></div><p>Available in this browser.</p><ul id="saved"></ul></section>
+        <section id="sources" aria-labelledby="sources-heading"><h2 id="sources-heading">Source library</h2><div id="library"></div></section></aside>
+    </div>
+  </main><footer>Independent production demonstration. Drafts are prepared for internal review.</footer>
+  <template id="scene-template"><article class="scene"><div class="section-head"><h3></h3><button class="remove" type="button">Remove scene</button></div><p class="source-note"></p><label>Narration<textarea class="narration" maxlength="1200" required rows="3"></textarea></label><label>Visual direction<input class="visual" maxlength="600" required></label><label class="duration">Duration in seconds<input class="seconds" type="number" min="1" max="600" required></label></article></template>
+</body></html>

@@ -1,0 +1,306 @@
+:root {
+  color-scheme: light;
+  --ink: #173e3c;
+  --paper: #faf9f5;
+  --border: #cdd7cc;
+  --accent: #245f54;
+  --secondary: #526763;
+  font: 16px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+header {
+  border-bottom: 1px solid var(--border);
+  background: #edf0e8;
+}
+
+nav,main,footer {
+  width: min(1160px,92vw);
+  margin: auto;
+}
+
+nav,.section-head,.intro,.add,.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+nav {
+  padding: 1rem 0;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: .22em;
+}
+
+.brand {
+  color: var(--ink);
+  font-size: 1.25rem;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.brand span {
+  font-weight: 450;
+  margin-left: .6em;
+  border-left: 1px solid var(--border);
+  padding-left: .8em;
+}
+
+h1,h2,h3,p {
+  margin: 0;
+}
+
+h1,h2 {
+  font-family: Georgia,"Times New Roman",serif;
+  font-weight: 500;
+}
+
+h1 {
+  font-size: clamp(2.8rem,7vw,5.6rem);
+  line-height: 1;
+  letter-spacing: -.05em;
+}
+
+h2 {
+  font-size: 1.7rem;
+  line-height: 1.2;
+}
+
+h3 {
+  font-size: 1.05rem;
+}
+
+p {
+  color: var(--secondary);
+}
+
+.intro {
+  padding: clamp(2rem,5vw,4rem) 0;
+  align-items: end;
+}
+
+.intro p {
+  margin-top: .9rem;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0,1.75fr) minmax(0,1fr);
+  align-items: start;
+  gap: 1.5rem;
+}
+
+.editor,aside section {
+  padding: clamp(1.2rem,3vw,2rem);
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: .7rem;
+}
+
+aside section+section {
+  margin-top: 1.5rem;
+}
+
+aside section>p,.section-head+p {
+  margin-top: .5rem;
+}
+
+.section-head {
+  align-items: baseline;
+}
+
+#runtime {
+  white-space: nowrap;
+  color: var(--accent);
+  font-weight: 650;
+}
+
+fieldset {
+  border: 0;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  min-width: 0;
+}
+
+label {
+  display: block;
+  font-weight: 650;
+  font-size: .9rem;
+}
+
+input,textarea,select,button {
+  font: inherit;
+}
+
+input,select,textarea {
+  width: 100%;
+  padding: .62rem .75rem;
+  border: 1px solid #a6b6aa;
+  background: white;
+  color: var(--ink);
+  border-radius: .3rem;
+}
+
+label+input,label+select,label input,label textarea {
+  margin-top: .25rem;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  color: var(--ink);
+  background: #f6f8f2;
+  border: 1px solid #a9b8ac;
+  border-radius: .35rem;
+  padding: .5rem .8rem;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: .52;
+  cursor: default;
+}
+
+button.primary {
+  background: var(--ink);
+  color: white;
+  border-color: var(--ink);
+}
+
+:focus-visible {
+  outline: 3px solid #cc863a;
+  outline-offset: 2px;
+}
+
+.source-picker {
+  margin: 1.3rem 0;
+}
+
+.add {
+  margin-top: .3rem;
+  gap: .6rem;
+}
+
+.add button {
+  white-space: nowrap;
+}
+
+.actions {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+.scene {
+  margin-top: 1.3rem;
+  border-left: 3px solid #84a391;
+  background: #f5f7f1;
+  padding: 1rem;
+}
+
+.scene label {
+  margin-top: .8rem;
+}
+
+.scene .remove {
+  font-size: .8rem;
+}
+
+.scene .duration {
+  max-width: 11rem;
+}
+
+.source-note {
+  font-size: .85rem;
+  margin: .25rem 0;
+}
+
+.source-entry {
+  margin-top: 1rem;
+  border-top: 1px solid var(--border);
+  padding-top: 1rem;
+}
+
+.source-entry details {
+  margin-top: .55rem;
+}
+
+.source-entry ul {
+  padding-left: 1.15rem;
+}
+
+.source-entry small {
+  display: block;
+  color: var(--secondary);
+}
+
+#status {
+  min-height: 1.5em;
+  margin-top: 1rem;
+}
+
+#saved {
+  list-style: none;
+  padding: 0;
+}
+
+#saved li {
+  margin: .6rem 0;
+}
+
+#saved button {
+  width: 100%;
+  text-align: left;
+}
+
+footer {
+  font-size: .85rem;
+  padding: 2rem 0;
+  color: var(--secondary);
+}
+
+@media(max-width:720px) {
+
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .intro {
+    display: block;
+  }
+
+  .intro>a {
+    display: inline-block;
+    margin-top: .75rem;
+  }
+
+  .section-head {
+    align-items: center;
+  }
+
+  .add {
+    align-items: stretch;
+    flex-wrap: wrap;
+  }
+
+  nav {
+    gap: .4rem;
+  }
+
+  nav>a:last-child {
+    font-size: .85rem;
+  }
+}

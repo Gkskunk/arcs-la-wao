@@ -1,0 +1,27 @@
+[
+  {
+    "id": "source-history",
+    "title": "Los Angeles Founder Chapter history",
+    "publisher": "ARCS Foundation, Los Angeles Chapter",
+    "url": "https://los-angeles.arcsfoundation.org/los-angeles/los-angeles-history",
+    "period": "Founding history",
+    "checkedAt": "2026-12-02",
+    "facts": [
+      {"id":"founding","heading":"The founding question","text":"Four women in Los Angeles sought advice from Caltech president Lee DuBridge about supporting American science after Sputnik."},
+      {"id":"incorporation","heading":"Incorporation in California","text":"The organization incorporated in California on September 5, 1958."},
+      {"id":"early-members","heading":"The first members","text":"The chapter’s history describes an early group of 53 philanthropic leaders in Los Angeles."}
+    ]
+  },
+  {
+    "id": "source-roster",
+    "title": "2026–2027 ARCS Scholars",
+    "publisher": "ARCS Foundation, Los Angeles Chapter",
+    "url": "https://los-angeles.arcsfoundation.org/2024-2025-arcs-scholars",
+    "period": "2026–2027 academic year",
+    "checkedAt": "2026-12-02",
+    "facts": [
+      {"id":"college-headings","heading":"College and institute listings","text":"The chapter lists California Institute of Technology, Harvey Mudd College and Pomona College on its 2026–2027 scholar page."},
+      {"id":"university-units","heading":"University research units","text":"The same page lists UCLA’s Brain Research Institute and two USC units, the Keck School of Medicine and Viterbi School of Engineering."}
+    ]
+  }
+]

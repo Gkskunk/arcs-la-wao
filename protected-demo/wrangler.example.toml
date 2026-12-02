@@ -1,0 +1,18 @@
+name = "arcs-story-studio-local"
+main = "entry.ts"
+compatibility_date = "2026-12-01"
+preview_urls = false
+
+[assets]
+directory = "site"
+binding = "ASSETS"
+run_worker_first = true
+
+[[d1_databases]]
+binding = "DRAFTS"
+database_name = "arcs-story-studio-drafts"
+database_id = "00000000-0000-4000-8000-000000000000"
+
+[[services]]
+binding = "PHX"
+service = "wao-demo"
