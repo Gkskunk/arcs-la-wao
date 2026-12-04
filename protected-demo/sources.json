@@ -23,5 +23,51 @@
       {"id":"college-headings","heading":"College and institute listings","text":"The chapter lists California Institute of Technology, Harvey Mudd College and Pomona College on its 2026–2027 scholar page."},
       {"id":"university-units","heading":"University research units","text":"The same page lists UCLA’s Brain Research Institute and two USC units, the Keck School of Medicine and Viterbi School of Engineering."}
     ]
+  },
+  {
+    "id": "source-members",
+    "title": "Los Angeles chapter membership categories",
+    "publisher": "ARCS Foundation, Los Angeles Chapter",
+    "url": "https://los-angeles.arcsfoundation.org/about/about-our-chapter/members",
+    "period": "2025–2026 membership year",
+    "checkedAt": "2026-12-04",
+    "facts": [
+      {"id":"membership-categories","heading":"Five membership categories","text":"The chapter’s 2025–2026 roster groups members into honorary, active, active life, associate, and associate life categories."}
+    ]
+  },
+  {
+    "id": "source-continuity",
+    "title": "Chapter archive announcing the scholar database",
+    "publisher": "ARCS Foundation, Los Angeles Chapter",
+    "url": "https://los-angeles.arcsfoundation.org/news",
+    "period": "August 16, 2011",
+    "checkedAt": "2026-12-04",
+    "facts": [
+      {"id":"scholar-database-launch","heading":"A new home for scholar records","text":"On August 16, 2011, the chapter announced a new website and scholar database in a message addressed to scholars and alumni."},
+      {"id":"volunteer-website-project","heading":"Three years of volunteer work","text":"The announcement credits chapter volunteers with three years of work on the website project."}
+    ]
+  },
+  {
+    "id": "source-development",
+    "title": "How scholar alumni support new awards",
+    "publisher": "ARCS Foundation, Los Angeles Chapter",
+    "url": "https://los-angeles.arcsfoundation.org/los-angeles/donate-arcs-foundation-los-angeles",
+    "period": "Undated chapter giving page",
+    "checkedAt": "2026-12-04",
+    "facts": [
+      {"id":"alumni-award-support","heading":"Alumni support the next cohort","text":"The Los Angeles chapter describes alumni gifts to its Scholar Award Fund as support for graduate and undergraduate students in science and engineering."}
+    ]
+  },
+  {
+    "id": "source-leadership",
+    "title": "Los Angeles chapter board responsibilities",
+    "publisher": "ARCS Foundation, Los Angeles Chapter",
+    "url": "https://los-angeles.arcsfoundation.org/los-angeles/officers-and-directors",
+    "period": "July 1, 2016 to June 30, 2017",
+    "checkedAt": "2026-12-04",
+    "facts": [
+      {"id":"historic-board-roles","heading":"How the board divided its work","text":"During the 2016–2017 term, the executive board assigned vice presidents to finance, development, membership, and university relations."},
+      {"id":"scholar-recognition-role","heading":"Recognizing scholars","text":"The chapter listed the Scholar Recognition Luncheon among the directors’ responsibilities for that board term."}
+    ]
   }
 ]
